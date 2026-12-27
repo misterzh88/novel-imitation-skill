@@ -1,0 +1,22 @@
+{
+  "source": "https://www.yanxuan.org",
+  "ranking_note": "站点无服务端浏览量数据，以首页推荐序为排序口径",
+  "items": [
+    {
+      "title": "清如许",
+      "author": "清如许",
+      "url": "https://www.yanxuan.org/yanxuan/J/%E6%B1%9F%E6%9C%88%E7%99%BD/%E6%B8%85%E5%A6%82%E8%AE%B8/",
+      "chars": 34383,
+      "fetched_at": "2026-11-29",
+      "folder": "抓取\\清如许\\原文.txt"
+    },
+    {
+      "title": "保安日记",
+      "author": "保安日记",
+      "url": "https://www.yanxuan.org/yanxuan/A/%E5%AE%89%E4%B8%83/%E4%BF%9D%E5%AE%89%E6%97%A5%E8%AE%B0/",
+      "chars": 41815,
+      "fetched_at": "2026-11-29",
+      "folder": "抓取\\保安日记\\原文.txt"
+    }
+  ]
+}
